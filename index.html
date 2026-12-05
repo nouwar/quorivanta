@@ -14,53 +14,281 @@
 
 <style>
 
-*{box-sizing:border-box}
+* {
 
-body{margin:0;background:#080e1b;color:#f4f7ff;font-family:Arial,sans-serif}
+  box-sizing: border-box;
 
-header{padding:22px 7%;display:flex;align-items:center;gap:12px;border-bottom:1px solid #1d2b40}
+}
 
-.logo{width:43px;height:43px;border:2px solid #28e0d0;border-radius:13px;display:grid;place-items:center;color:#28e0d0;font-size:27px;font-weight:bold;box-shadow:0 0 18px #28e05533}
+body {
 
-.brand{font-size:21px;font-weight:bold;letter-spacing:2px}
+  margin: 0;
 
-.brand span{color:#28e0d0}
+  background: #080e1b;
 
-main{max-width:1050px;margin:65px auto;padding:0 22px}
+  color: #f4f7ff;
 
-.tag{color:#28e0d0;font-size:12px;letter-spacing:2px;font-weight:bold}
+  font-family: Arial, sans-serif;
 
-h1{font-size:clamp(34px,6vw,55px);line-height:1.12;margin:18px 0}
+}
 
-h1 span{color:#28e0d0}
+header {
 
-.intro{color:#9eacc2;line-height:1.7;max-width:650px}
+  padding: 22px 7%;
 
-.panel{margin-top:38px;background:#101b2c;border:1px solid #24364e;border-radius:18px;padding:26px}
+  display: flex;
 
-.panel h2{margin-top:0;font-size:19px}
+  align-items: center;
 
-label{display:block;color:#aab8cc;margin:18px 0 10px;font-size:14px}
+  gap: 12px;
 
-.inputrow{display:flex;gap:10px;flex-wrap:wrap}
+  border-bottom: 1px solid #1d2b40;
 
-input{flex:1;min-width:190px;background:#091322;border:1px solid #34465e;border-radius:10px;padding:16px;color:white;font-size:15px}
+}
 
-button{background:#28d8c8;color:#06131d;border:0;border-radius:10px;padding:16px 22px;font-weight:bold;font-size:14px;cursor:pointer}
+.logo {
 
-button:hover{background:#61eee0}
+  width: 43px;
 
-#message{margin-top:18px;color:#28e0d0;line-height:1.6}
+  height: 43px;
 
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:15px;margin-top:25px}
+  border: 2px solid #28e0d0;
 
-.card{background:#101b2c;border:1px solid #24364e;border-radius:15px;padding:20px}
+  border-radius: 13px;
 
-.card strong{display:block;font-size:23px;color:#28e0d0;margin-bottom:8px}
+  display: grid;
 
-.card p{color:#9eacc2;font-size:13px;line-height:1.5;margin-bottom:0}
+  place-items: center;
 
-footer{text-align:center;color:#718096;padding:45px 15px;font-size:12px}
+  color: #28e0d0;
+
+  font-size: 27px;
+
+  font-weight: bold;
+
+  box-shadow: 0 0 18px #28e05533;
+
+}
+
+.brand {
+
+  font-size: 21px;
+
+  font-weight: bold;
+
+  letter-spacing: 2px;
+
+}
+
+.brand span,
+
+h1 span {
+
+  color: #28e0d0;
+
+}
+
+main {
+
+  max-width: 1050px;
+
+  margin: 65px auto;
+
+  padding: 0 22px;
+
+}
+
+.tag {
+
+  color: #28e0d0;
+
+  font-size: 12px;
+
+  letter-spacing: 2px;
+
+  font-weight: bold;
+
+}
+
+h1 {
+
+  font-size: clamp(34px, 6vw, 55px);
+
+  line-height: 1.12;
+
+  margin: 18px 0;
+
+}
+
+.intro {
+
+  color: #9eacc2;
+
+  line-height: 1.7;
+
+  max-width: 650px;
+
+}
+
+.panel {
+
+  margin-top: 38px;
+
+  background: #101b2c;
+
+  border: 1px solid #24364e;
+
+  border-radius: 18px;
+
+  padding: 26px;
+
+}
+
+.panel h2 {
+
+  margin-top: 0;
+
+  font-size: 19px;
+
+}
+
+label {
+
+  display: block;
+
+  color: #aab8cc;
+
+  margin: 18px 0 10px;
+
+  font-size: 14px;
+
+}
+
+.inputrow {
+
+  display: flex;
+
+  gap: 10px;
+
+  flex-wrap: wrap;
+
+}
+
+input {
+
+  flex: 1;
+
+  min-width: 190px;
+
+  background: #091322;
+
+  border: 1px solid #34465e;
+
+  border-radius: 10px;
+
+  padding: 16px;
+
+  color: white;
+
+  font-size: 15px;
+
+}
+
+button {
+
+  background: #28d8c8;
+
+  color: #06131d;
+
+  border: 0;
+
+  border-radius: 10px;
+
+  padding: 16px 22px;
+
+  font-weight: bold;
+
+  font-size: 14px;
+
+  cursor: pointer;
+
+}
+
+button:hover {
+
+  background: #61eee0;
+
+}
+
+#message {
+
+  margin-top: 18px;
+
+  color: #28e0d0;
+
+  line-height: 1.6;
+
+}
+
+.cards {
+
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+
+  gap: 15px;
+
+  margin-top: 25px;
+
+}
+
+.card {
+
+  background: #101b2c;
+
+  border: 1px solid #24364e;
+
+  border-radius: 15px;
+
+  padding: 20px;
+
+}
+
+.card strong {
+
+  display: block;
+
+  font-size: 23px;
+
+  color: #28e0d0;
+
+  margin-bottom: 8px;
+
+}
+
+.card p {
+
+  color: #9eacc2;
+
+  font-size: 13px;
+
+  line-height: 1.5;
+
+  margin-bottom: 0;
+
+}
+
+footer {
+
+  text-align: center;
+
+  color: #718096;
+
+  padding: 45px 15px;
+
+  font-size: 12px;
+
+}
 
 </style>
 
@@ -70,115 +298,153 @@ footer{text-align:center;color:#718096;padding:45px 15px;font-size:12px}
 
 <header>
 
-<div class="logo">Q</div>
+  <div class="logo">Q</div>
 
-<div class="brand">QUORI<span>VANTA</span></div>
+  <div class="brand">QUORI<span>VANTA</span></div>
 
 </header>
 
 <main>
 
-<div class="tag">WEB ACCESSIBILITY PLATFORM</div>
+  <div class="tag">WEB ACCESSIBILITY PLATFORM</div>
 
-<h1>Rendez votre site<br><span>accessible à tous.</span></h1>
+  <h1>
 
-<p class="intro">
+    Rendez votre site<br>
 
-Analysez l'accessibilité de vos sites Internet, identifiez les obstacles
+    <span>accessible à tous.</span>
 
-et découvrez les améliorations à apporter grâce à QUORIVANTA.
+  </h1>
 
-</p>
+  <p class="intro">
 
-<section class="panel">
+    Analysez l'accessibilité de vos sites Internet,
 
-<h2>Commencer une analyse</h2>
+    identifiez les obstacles et découvrez les améliorations
 
-<p class="intro">Entrez l'adresse du site que vous souhaitez examiner.</p>
+    à apporter grâce à QUORIVANTA.
 
-<label for="website">Adresse du site Internet</label>
+  </p>
 
-<div class="inputrow">
+  <section class="panel">
 
-<input id="website" type="url" placeholder="https://exemple.com">
+    <h2>Commencer une analyse</h2>
 
-<button onclick="startAudit()">Analyser mon site</button>
+    <p class="intro">
 
-</div>
+      Entrez l'adresse du site que vous souhaitez examiner.
 
-<div id="message" aria-live="polite"></div>
+    </p>
 
-</section>
+    <label for="website">Adresse du site Internet</label>
 
-<section class="cards">
+    <div class="inputrow">
 
-<div class="card">
+      <input
 
-<strong>01</strong>
+        id="website"
 
-Analyse du site
+        type="url"
 
-<p>Préparez l'examen des pages de votre site Internet.</p>
+        placeholder="https://exemple.com"
 
-</div>
+      >
 
-<div class="card">
+      <button onclick="startAudit()">
 
-<strong>02</strong>
+        Analyser mon site
 
-Détection des problèmes
+      </button>
 
-<p>Identifiez les obstacles à l'accessibilité numérique.</p>
+    </div>
 
-</div>
+    <div id="message" aria-live="polite"></div>
 
-<div class="card">
+  </section>
 
-<strong>03</strong>
+  <section class="cards">
 
-Rapport détaillé
+    <div class="card">
 
-<p>Obtenez des recommandations pour améliorer votre site.</p>
+      <strong>01</strong>
 
-</div>
+      Analyse du site
 
-</section>
+      <p>Préparez l'examen des pages de votre site Internet.</p>
+
+    </div>
+
+    <div class="card">
+
+      <strong>02</strong>
+
+      Détection des problèmes
+
+      <p>Identifiez les obstacles à l'accessibilité numérique.</p>
+
+    </div>
+
+    <div class="card">
+
+      <strong>03</strong>
+
+      Rapport détaillé
+
+      <p>Obtenez des recommandations pour améliorer votre site.</p>
+
+    </div>
+
+  </section>
 
 </main>
 
-<footer>© 2026 QUORIVANTA — Accessibility made smarter.</footer>
+<footer>
+
+  © 2026 QUORIVANTA — Accessibility made smarter.
+
+</footer>
 
 <script>
 
-function startAudit(){
+function startAudit() {
 
-const field=document.getElementById("website");
+  const field = document.getElementById("website");
 
-const message=document.getElementById("message");
+  const message = document.getElementById("message");
 
-let address=field.value.trim();
+  const address = field.value.trim();
 
-if(!address){
+  if (!address) {
 
-message.textContent="Veuillez saisir une adresse Internet.";
+    message.textContent = "Veuillez saisir une adresse Internet.";
 
-return;
+    return;
 
-}
+  }
 
-try{
+  try {
 
-const url=new URL(address);
+    const url = new URL(address);
 
-if(!["http:","https:"].includes(url.protocol)) throw new Error();
+    if (!["http:", "https:"].includes(url.protocol)) {
 
-message.textContent="Adresse enregistrée : "+url.hostname+". L'interface est prête. Le moteur d'analyse réel sera connecté dans une prochaine étape.";
+      throw new Error("Adresse invalide");
 
-}catch(e){
+    }
 
-message.textContent="Adresse invalide. Exemple : https://exemple.com";
+    message.textContent =
 
-}
+      "Adresse enregistrée : " + url.hostname +
+
+      ". L'interface est prête. Le moteur d'analyse réel reste à connecter.";
+
+  } catch (error) {
+
+    message.textContent =
+
+      "Adresse invalide. Exemple : https://exemple.com";
+
+  }
 
 }
 
