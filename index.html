@@ -449,13 +449,19 @@ async function startAudit() {
       throw new Error(data.error || "Analyse impossible.");
     }
 
-    message.textContent =
-      "Analyse terminée\n\n" +
-      "Site : " + data.website + "\n" +
-      "Pages analysées : " + data.pagesChecked + "\n" +
-      "Problèmes détectés : " + data.issuesFound + "\n\n" +
-      data.issues.map(issue => "- " + issue.message).join("\n");
-
+message.textContent =
+  "Analyse terminée\n\n" +
+  "Site : " + data.website + "\n" +
+  "Score indicatif : " + (data.score ?? "Non disponible") + "/100\n" +
+  "Pages analysées : " + data.pagesChecked + "\n" +
+  "Problèmes détectés : " + data.issuesFound + "\n" +
+  "Priorité haute : " + data.summary.high + "\n" +
+  "Priorité moyenne : " + data.summary.medium + "\n\n" +
+  data.issues.map(issue =>
+    issue.type + " : " + issue.message + "\n" +
+    "Recommandation : " + (issue.recommendation || "À vérifier")
+  ).join("\n\n") +
+  "\n\n" + data.note;
   } catch (error) {
     message.textContent = "Erreur : " + error.message;
   }
